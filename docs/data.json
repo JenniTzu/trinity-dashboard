@@ -237563,16 +237563,16 @@
   "dates": [],
   "latest": {
     "date": "2026-12-04",
-    "timestamp": "2026-12-04 05:21:35 CST",
+    "timestamp": "2026-12-04 18:56:41 CST",
     "market": {
-      "fgi": 47.2,
+      "fgi": 47.1,
       "fgi_label": "中性",
       "fgi_history": {
-        "1w": 21.34,
-        "1m": 23.54,
+        "1w": 29.46,
+        "1m": 34.17,
         "3m": 45.23,
         "6m": 39.37,
-        "1y": 24.77
+        "1y": 36.03
       },
       "fgi_indicators": {
         "market_momentum_sp500": {
@@ -237584,7 +237584,7 @@
           "rating": "fear"
         },
         "stock_price_breadth": {
-          "score": 52.4,
+          "score": 52.6,
           "rating": "neutral"
         },
         "put_call_options": {
@@ -237596,7 +237596,7 @@
           "rating": "neutral"
         },
         "junk_bond_demand": {
-          "score": 31.8,
+          "score": 30.8,
           "rating": "fear"
         },
         "safe_haven_demand": {
@@ -237604,28 +237604,24 @@
           "rating": "extreme greed"
         }
       },
-      "vix": 18.39,
+      "vix": 20.44,
       "treasury_10y": 5.08,
       "credit_spread": 3.48,
       "credit_label": "過熱（< 300bps）",
       "environment": {
-        "fgi": 47.2,
-        "vix": 18.39,
+        "fgi": 47.1,
+        "vix": 20.44,
         "credit_spread": 3.48,
         "emotion": "中性",
         "credit_label": "過熱",
         "pendulum": "極度貪婪",
         "stance": "大幅減少新倉，等待回調",
         "color": "red",
-        "total_score": -4.5,
-        "vix_state": "正常",
+        "total_score": -3.5,
+        "vix_state": "警戒",
         "tnx_note": "殖利率偏高，股票估值壓力大"
       },
       "vix_history": [
-        {
-          "date": "2026-10-23",
-          "value": 19.45
-        },
         {
           "date": "2026-10-26",
           "value": 18.39
@@ -237740,7 +237736,11 @@
         },
         {
           "date": "2026-12-03",
-          "value": 18.39
+          "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 20.44
         }
       ],
       "tnx_history": [
@@ -237989,14 +237989,14 @@
       ]
     },
     "track_a": {
-      "fgi": 47.2,
-      "vix": 18.39,
+      "fgi": 47.1,
+      "vix": 20.44,
       "fgi_trigger": false,
       "vix_trigger": false,
       "fgi_threshold": 25,
       "vix_threshold": 30,
       "signal": "neutral",
-      "signal_text": "條件未達標（FGI=47.2, VIX=18.4）",
+      "signal_text": "條件未達標（FGI=47.1, VIX=20.4）",
       "add_amount_pct": 0
     },
     "track_b": {
@@ -238005,7 +238005,7 @@
         "score": 90,
         "breakdown": {
           "pe": 30,
-          "pe_detail": "PE=16.2, 10Y均=28",
+          "pe_detail": "PE=16.3, 10Y均=28",
           "fcf": 10,
           "fcf_detail": "FCF Yield=2.7%",
           "w52": 20,
@@ -238070,7 +238070,7 @@
           "ma200": 0,
           "ma200_detail": "200MA偏離=+22.2%",
           "analyst": 4,
-          "analyst_detail": "上漲空間=+5.7%"
+          "analyst_detail": "上漲空間=+6.0%"
         },
         "signal": "neutral",
         "signal_text": "尚未達標（14分 < 70分）",
@@ -238127,7 +238127,7 @@
           "ma200": 12,
           "ma200_detail": "200MA偏離=-14.2%",
           "analyst": 15,
-          "analyst_detail": "上漲空間=+51.3%"
+          "analyst_detail": "上漲空間=+51.0%"
         },
         "signal": "neutral",
         "signal_text": "尚未達標（52分 < 70分）",
@@ -238157,29 +238157,29 @@
       "TSM": {
         "ticker": "TSM",
         "rsi": 48.73,
-        "vol_ratio": 0.69,
+        "vol_ratio": 0.7,
         "rsi_trigger": false,
         "vol_confirm": false,
         "signal": "neutral",
-        "signal_text": "無波段訊號（RSI=48.7, 量比=0.69）"
+        "signal_text": "無波段訊號（RSI=48.7, 量比=0.70）"
       },
       "PLTR": {
         "ticker": "PLTR",
         "rsi": 56.92,
-        "vol_ratio": 0.64,
+        "vol_ratio": 0.65,
         "rsi_trigger": false,
         "vol_confirm": false,
         "signal": "neutral",
-        "signal_text": "無波段訊號（RSI=56.9, 量比=0.64）"
+        "signal_text": "無波段訊號（RSI=56.9, 量比=0.65）"
       },
       "NVDA": {
         "ticker": "NVDA",
         "rsi": 39.31,
-        "vol_ratio": 1.34,
+        "vol_ratio": 1.36,
         "rsi_trigger": false,
         "vol_confirm": false,
         "signal": "neutral",
-        "signal_text": "無波段訊號（RSI=39.3, 量比=1.34）"
+        "signal_text": "無波段訊號（RSI=39.3, 量比=1.36）"
       }
     },
     "pyramid": {
@@ -238254,10 +238254,10 @@
       "NVDA": {
         "name": "NVIDIA Corporation",
         "price": 150.57,
-        "pe_ratio": 16.172932,
+        "pe_ratio": 16.295456,
         "rsi14": 39.31,
         "ma200_dev": -25.26,
-        "volume_ratio": 1.34,
+        "volume_ratio": 1.36,
         "fcf_yield": 2.73,
         "roe": 117.36,
         "from_52w_high": -38.13,
@@ -238303,22 +238303,22 @@
         ],
         "news": [
           {
+            "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
+            "publisher": "Yahoo Finance",
+            "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
+            "time": "2026-12-04 04:53"
+          },
+          {
             "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
             "publisher": "Yahoo Finance",
             "link": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
             "time": "2026-12-04 05:18"
           },
           {
-            "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-            "publisher": "Yahoo Finance",
-            "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
-            "time": "2026-12-04 04:53"
-          },
-          {
-            "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+            "title": "Nvidia admits its chips reach China: What that costs shareholders",
             "publisher": "Yahoo Finance Video",
-            "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-            "time": "2026-12-04 04:11"
+            "link": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+            "time": "2026-12-04 06:13"
           }
         ],
         "next_earnings": "2027-02-24",
@@ -238335,7 +238335,7 @@
         "pe_ratio": 15.232898,
         "rsi14": 49.0,
         "ma200_dev": -13.1,
-        "volume_ratio": 0.81,
+        "volume_ratio": 0.82,
         "fcf_yield": -0.03,
         "roe": 44.29,
         "from_52w_high": -28.61,
@@ -238381,22 +238381,22 @@
         ],
         "news": [
           {
-            "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
-            "publisher": "Motley Fool",
-            "link": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
-            "time": "2026-12-04 05:05"
-          },
-          {
-            "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
-            "publisher": "Motley Fool",
-            "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
-            "time": "2026-12-04 04:35"
-          },
-          {
-            "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+            "title": "3 Canadian AI Stocks To Own In December 2026",
             "publisher": "Simply Wall St.",
-            "link": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
-            "time": "2026-12-04 04:14"
+            "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
+            "time": "2026-12-04 18:13"
+          },
+          {
+            "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+            "publisher": "Yahoo Finance",
+            "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+            "time": "2026-12-04 18:08"
+          },
+          {
+            "title": "1 Stat That Makes Apple Hard to Ignore This December",
+            "publisher": "Motley Fool",
+            "link": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+            "time": "2026-12-04 18:05"
           }
         ],
         "next_earnings": "2027-02-03",
@@ -238413,7 +238413,7 @@
         "pe_ratio": 24.379436,
         "rsi14": 31.91,
         "ma200_dev": 4.9,
-        "volume_ratio": 0.81,
+        "volume_ratio": 0.83,
         "fcf_yield": 0.09,
         "roe": 34.22,
         "from_52w_high": -16.46,
@@ -238459,22 +238459,22 @@
         ],
         "news": [
           {
-            "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-            "publisher": "Yahoo Finance Video",
-            "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-            "time": "2026-12-04 00:33"
-          },
-          {
-            "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+            "title": "Bill Gates warns Congress AI will soon beat people at most tasks and erase many jobs for good",
             "publisher": "Yahoo Finance",
-            "link": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html",
-            "time": "2026-12-03 06:00"
+            "link": "https://finance.yahoo.com/technology/article/bill-gates-warns-congress-ai-will-soon-beat-people-at-most-tasks-and-erase-many-jobs-for-good-080200172.html",
+            "time": "2026-12-04 16:02"
           },
           {
-            "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
-            "publisher": "TIKR",
-            "link": "https://www.tikr.com/blog/snowflake-admits-it-ai-margins-are-lower-the-microsoft-contract-is-great-news-but-it-cant-save-snowflake-from-a-less-profitable-future?ref=yahoofinance&tlnk=yf-261203-jh3gpr3q",
-            "time": "2026-12-04 04:35"
+            "title": "3 Canadian AI Stocks To Own In December 2026",
+            "publisher": "Simply Wall St.",
+            "link": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html",
+            "time": "2026-12-04 18:13"
+          },
+          {
+            "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+            "publisher": "Yahoo Finance",
+            "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+            "time": "2026-12-04 18:08"
           }
         ],
         "next_earnings": "2027-01-27",
@@ -238491,12 +238491,12 @@
         "pe_ratio": 34.929382,
         "rsi14": 60.23,
         "ma200_dev": 22.24,
-        "volume_ratio": 0.83,
+        "volume_ratio": 0.84,
         "fcf_yield": 2.61,
         "roe": 63.51,
         "from_52w_high": -2.69,
-        "analyst_target": 454.89368,
-        "upside_pct": 5.71,
+        "analyst_target": 456.23578,
+        "upside_pct": 6.02,
         "week52_high": 442.23,
         "week52_low": 293.89,
         "gross_margin_trend": [
@@ -238537,22 +238537,22 @@
         ],
         "news": [
           {
-            "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
-            "publisher": "Zacks",
-            "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html",
-            "time": "2026-12-04 01:11"
+            "title": "Terry Smith Is Fleeing Big Tech—and Betting on These 5 Stocks",
+            "publisher": "Insider Monkey",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-fleeing-big-tech-231040585.html",
+            "time": "2026-12-04 07:10"
           },
           {
-            "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
-            "publisher": "Zacks",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html",
-            "time": "2026-12-03 21:31"
+            "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
+            "publisher": "Motley Fool",
+            "link": "https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/",
+            "time": "2026-12-04 05:40"
           },
           {
-            "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who’s Right?",
-            "publisher": "TIKR",
-            "link": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8",
-            "time": "2026-12-03 21:27"
+            "title": "5 Best Dow Jones Stocks To Buy Right Now",
+            "publisher": "Insider Monkey",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html",
+            "time": "2026-12-04 05:26"
           }
         ],
         "next_earnings": "2027-01-26",
@@ -238566,10 +238566,10 @@
       "BRK-B": {
         "name": "Berkshire Hathaway Inc. New",
         "price": 574.46,
-        "pe_ratio": 16.077806,
+        "pe_ratio": 16.118406,
         "rsi14": 56.42,
         "ma200_dev": 13.62,
-        "volume_ratio": 0.71,
+        "volume_ratio": 0.74,
         "fcf_yield": 4.3,
         "roe": 10.57,
         "from_52w_high": -3.76,
@@ -238598,22 +238598,22 @@
         ],
         "news": [
           {
-            "title": "Warren Buffett's net worth was $157 billion —here's where his fortune goes now",
-            "publisher": "Yahoo Finance",
-            "link": "https://finance.yahoo.com/markets/article/warren-buffetts-net-worth-was-157-billion-heres-where-his-fortune-goes-now-180108781.html",
-            "time": "2026-12-04 02:01"
-          },
-          {
-            "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+            "title": "Warren Buffett's Successor, Greg Abel, Has 27% of Berkshire Hathaway's $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41% Annually",
             "publisher": "Motley Fool",
-            "link": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
-            "time": "2026-12-04 04:35"
+            "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-successor-greg-abel-27-berkshire-hathaway-359-billion-portfolio-3-stocks-yielding-41-annually/",
+            "time": "2026-12-04 18:26"
           },
           {
-            "title": "Jim Cramer: Coca-Cola Is “the Only Safety Stock That’s Still Safe”",
-            "publisher": "24/7 Wall St.",
-            "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-coca-cola-is-the-only-safety-stock-thats-still-safe/",
-            "time": "2026-12-04 04:02"
+            "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
+            "publisher": "Motley Fool",
+            "link": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/",
+            "time": "2026-12-04 18:10"
+          },
+          {
+            "title": "Warren Buffett Made His First Investment in 1942 While 'Bad News Arrived Daily.' He Says $114.75 in an S&P 500 Index Fund Would Have Grown to $606,811.",
+            "publisher": "Motley Fool",
+            "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811/",
+            "time": "2026-12-04 17:50"
           }
         ],
         "next_earnings": "2027-03-01",
@@ -238674,12 +238674,12 @@
         "pe_ratio": 33.666832,
         "rsi14": 44.17,
         "ma200_dev": -14.18,
-        "volume_ratio": 1.08,
+        "volume_ratio": 1.09,
         "fcf_yield": 1.97,
         "roe": 65.64,
         "from_52w_high": -31.59,
-        "analyst_target": 2070.0615,
-        "upside_pct": 51.3,
+        "analyst_target": 2065.8147,
+        "upside_pct": 50.99,
         "week52_high": 1999.96,
         "week52_low": 1010.01,
         "gross_margin_trend": [
@@ -238720,22 +238720,22 @@
         ],
         "news": [
           {
-            "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
-            "publisher": "24/7 Wall St.",
-            "link": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
-            "time": "2026-12-04 03:42"
+            "title": "Europe's STOXX 600 muted ahead of US jobs data; AI growth doubts hit tech",
+            "publisher": "Reuters",
+            "link": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-tech-weakness-081030034.html",
+            "time": "2026-12-04 18:02"
           },
           {
-            "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”",
-            "publisher": "TIKR",
-            "link": "https://www.tikr.com/blog/lam-research-soars-6-on-bullish-goldman-outlook-analyst-calls-chip-equipment-the-key-segment?ref=yahoofinance&tlnk=yf-261203-pjgv9834",
-            "time": "2026-12-04 02:04"
+            "title": "Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-reduces-planned-094016380.html",
+            "time": "2026-12-04 17:40"
           },
           {
-            "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
-            "publisher": "Stocktwits",
-            "link": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI",
-            "time": "2026-12-03 23:15"
+            "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
+            "publisher": "The Wall Street Journal",
+            "link": "https://www.wsj.com/finance/stocks/asian-stocks-rally-need-fundamentals-beyond-buybacks-support-measures-ca8bdc4b?siteid=yhoof2&yptr=yahoo",
+            "time": "2026-12-04 16:38"
           }
         ],
         "next_earnings": "2027-01-27",
@@ -238804,16 +238804,16 @@
             "time": "2026-12-04 04:11"
           },
           {
-            "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-            "publisher": "Reuters",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-            "time": "2026-12-04 05:14"
+            "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+            "publisher": "Investing.com",
+            "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+            "time": "2026-12-04 18:42"
           },
           {
-            "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-            "publisher": "Simply Wall St.",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-            "time": "2026-12-04 03:08"
+            "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+            "publisher": "Reuters",
+            "link": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+            "time": "2026-12-04 18:37"
           }
         ],
         "next_earnings": "2027-02-02",
@@ -238827,10 +238827,10 @@
       "TSM": {
         "name": "Taiwan Semiconductor Manufactur",
         "price": 376.05,
-        "pe_ratio": 24.371353,
+        "pe_ratio": 24.013409,
         "rsi14": 48.73,
         "ma200_dev": -6.54,
-        "volume_ratio": 0.69,
+        "volume_ratio": 0.7,
         "fcf_yield": 53.46,
         "roe": 41.86,
         "from_52w_high": -22.86,
@@ -238876,22 +238876,22 @@
         ],
         "news": [
           {
-            "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
-            "publisher": "24/7 Wall St.",
-            "link": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
-            "time": "2026-12-04 03:12"
+            "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+            "publisher": "MT Newswires",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html",
+            "time": "2026-12-04 17:35"
           },
           {
-            "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-            "publisher": "The Wall Street Journal",
-            "link": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
-            "time": "2026-12-04 02:55"
+            "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+            "publisher": "Zacks",
+            "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+            "time": "2026-12-04 15:46"
           },
           {
-            "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-            "publisher": "24/7 Wall St.",
-            "link": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/",
-            "time": "2026-12-04 00:05"
+            "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+            "publisher": "Stocktwits",
+            "link": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS",
+            "time": "2026-12-04 15:31"
           }
         ],
         "next_earnings": "2027-01-14",
@@ -238908,7 +238908,7 @@
         "pe_ratio": 121.99329,
         "rsi14": 56.92,
         "ma200_dev": 16.96,
-        "volume_ratio": 0.64,
+        "volume_ratio": 0.65,
         "fcf_yield": 0.61,
         "roe": 40.91,
         "from_52w_high": -14.64,
@@ -238954,22 +238954,22 @@
         ],
         "news": [
           {
-            "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
-            "publisher": "Investor's Business Daily",
-            "link": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
-            "time": "2026-12-04 03:10"
+            "title": "Cathie Wood Just Sold $7 Million of Palantir Across 2 ARK Funds",
+            "publisher": "TIKR",
+            "link": "https://www.tikr.com/blog/cathie-wood-just-sold-7-million-of-palantir-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-jgh5pxr7",
+            "time": "2026-12-04 16:48"
           },
           {
-            "title": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
-            "publisher": "24/7 Wall St.",
-            "link": "https://247wallst.com/investing/2026/12/03/c3-ai-stock-plunges-19-after-hours-as-it-pulls-its-full-year-forecast/",
-            "time": "2026-12-04 02:38"
+            "title": "Palantir’s Louis Mosley reveals his AI fear: ‘What if we no longer live in a world where the West can be sovereign over its own fate?’",
+            "publisher": "Fortune",
+            "link": "https://finance.yahoo.com/technology/ai/articles/palantir-louis-mosley-reveals-ai-080000591.html",
+            "time": "2026-12-04 16:00"
           },
           {
-            "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-            "publisher": "24/7 Wall St.",
-            "link": "https://247wallst.com/investing/2026/12/03/ondas-gains-5-as-it-unveils-palantir-backed-ai-battle-planning-platform-red-cat-climbs-7-unusual-machines-rises-6/",
-            "time": "2026-12-04 01:51"
+            "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+            "publisher": "Stocktwits",
+            "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ",
+            "time": "2026-12-04 13:33"
           }
         ],
         "next_earnings": "2027-02-01",
@@ -238986,7 +238986,7 @@
         "pe_ratio": null,
         "rsi14": 45.63,
         "ma200_dev": -14.46,
-        "volume_ratio": 1.49,
+        "volume_ratio": 1.54,
         "fcf_yield": null,
         "roe": null,
         "from_52w_high": -32.74,
@@ -238998,6 +238998,12 @@
         "roe_trend": [],
         "news": [
           {
+            "title": "Bank of America picks two metals to beat gold in 2027",
+            "publisher": "TheStreet",
+            "link": "https://www.thestreet.com/investing/bank-of-america-copper-aluminum-beat-gold-2027",
+            "time": "2026-12-04 09:37"
+          },
+          {
             "title": "Gold and Silver Prices Just Fell for a Third Straight Month",
             "publisher": "24/7 Wall St.",
             "link": "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/",
@@ -239008,12 +239014,6 @@
             "publisher": "Trefis",
             "link": "https://www.trefis.com/stock/hl/articles/630005/when-gold-slips-how-far-does-hecla-stock-fall/2026-12-01",
             "time": "2026-12-01 21:38"
-          },
-          {
-            "title": "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries",
-            "publisher": "Zacks",
-            "link": "https://finance.yahoo.com/markets/commodities/articles/4-reasons-buy-gold-etfs-120000662.html",
-            "time": "2026-12-01 20:00"
           }
         ],
         "next_earnings": null,
@@ -239027,10 +239027,10 @@
       "QQQ": {
         "name": "Invesco QQQ Trust, Series 1",
         "price": 672.16,
-        "pe_ratio": 27.686392,
+        "pe_ratio": 25.245773,
         "rsi14": 50.36,
         "ma200_dev": -1.74,
-        "volume_ratio": 0.83,
+        "volume_ratio": 0.87,
         "fcf_yield": null,
         "roe": null,
         "from_52w_high": -11.89,
@@ -239042,22 +239042,22 @@
         "roe_trend": [],
         "news": [
           {
+            "title": "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
+            "publisher": "Motley Fool",
+            "link": "https://www.fool.com/investing/2026/12/03/vanguard-s-growth-etf-charges-a-fraction-of-invesco-qqq-s-fee-here-s-the-one-i-think-is-the-better-20-year-holding/",
+            "time": "2026-12-04 12:17"
+          },
+          {
+            "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
+            "publisher": "Stocktwits",
+            "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap",
+            "time": "2026-12-04 07:08"
+          },
+          {
             "title": "QQQ vs. SPMO: Two Different Ways to Bet Big on Tech Right Now",
             "publisher": "Motley Fool",
             "link": "https://www.fool.com/investing/2026/12/03/qqq-vs-spmo-two-different-ways-bet-big-on-tech-right-now/",
             "time": "2026-12-04 03:51"
-          },
-          {
-            "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
-            "publisher": "MT Newswires",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html",
-            "time": "2026-12-04 02:14"
-          },
-          {
-            "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
-            "publisher": "Stocktwits",
-            "link": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
-            "time": "2026-12-04 01:51"
           }
         ],
         "next_earnings": null,
@@ -239074,7 +239074,7 @@
         "pe_ratio": 25.331257,
         "rsi14": 48.02,
         "ma200_dev": -10.94,
-        "volume_ratio": 0.82,
+        "volume_ratio": 0.85,
         "fcf_yield": null,
         "roe": null,
         "from_52w_high": -30.17,
@@ -239086,6 +239086,12 @@
         "roe_trend": [],
         "news": [
           {
+            "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
+            "publisher": "Stocktwits",
+            "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap",
+            "time": "2026-12-04 07:08"
+          },
+          {
             "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
             "publisher": "24/7 Wall St.",
             "link": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/",
@@ -239096,12 +239102,6 @@
             "publisher": "Trefis",
             "link": "https://www.trefis.com/stock/igv/articles/630851/waiting-on-igv-to-catch-chips-history-is-mixed/2026-12-03",
             "time": "2026-12-04 03:36"
-          },
-          {
-            "title": "Top Semiconductor ETFs to Buy Before 2026 Ends",
-            "publisher": "Zacks",
-            "link": "https://finance.yahoo.com/markets/stocks/articles/top-semiconductor-etfs-buy-2026-115300585.html",
-            "time": "2026-12-03 19:53"
           }
         ],
         "next_earnings": null,
@@ -239115,7 +239115,7 @@
       "XLF": {
         "name": "State Street Financial Select S",
         "price": 56.6,
-        "pe_ratio": 15.287631,
+        "pe_ratio": 16.07643,
         "rsi14": 49.35,
         "ma200_dev": 4.95,
         "volume_ratio": 1.03,
@@ -239158,14 +239158,14 @@
       },
       "XLE": {
         "name": "State Street Energy Select Sect",
-        "price": 62.82,
-        "pe_ratio": 15.690894,
-        "rsi14": 48.37,
-        "ma200_dev": 5.44,
-        "volume_ratio": 0.65,
+        "price": 62.83,
+        "pe_ratio": 13.849033,
+        "rsi14": 48.42,
+        "ma200_dev": 5.45,
+        "volume_ratio": 0.66,
         "fcf_yield": null,
         "roe": null,
-        "from_52w_high": -10.45,
+        "from_52w_high": -10.43,
         "analyst_target": null,
         "upside_pct": null,
         "week52_high": 70.15,
@@ -239370,14 +239370,14 @@
       "date": "2026-12-04",
       "agent": "策略分析師",
       "track_a": {
-        "fgi": 47.2,
-        "vix": 18.39,
+        "fgi": 47.1,
+        "vix": 20.44,
         "fgi_trigger": false,
         "vix_trigger": false,
         "fgi_threshold": 25,
         "vix_threshold": 30,
         "signal": "neutral",
-        "signal_text": "條件未達標（FGI=47.2, VIX=18.4）",
+        "signal_text": "條件未達標（FGI=47.1, VIX=20.4）",
         "add_amount_pct": 0
       },
       "track_b": {
@@ -239386,7 +239386,7 @@
           "score": 90,
           "breakdown": {
             "pe": 30,
-            "pe_detail": "PE=16.2, 10Y均=28",
+            "pe_detail": "PE=16.3, 10Y均=28",
             "fcf": 10,
             "fcf_detail": "FCF Yield=2.7%",
             "w52": 20,
@@ -239451,7 +239451,7 @@
             "ma200": 0,
             "ma200_detail": "200MA偏離=+22.2%",
             "analyst": 4,
-            "analyst_detail": "上漲空間=+5.7%"
+            "analyst_detail": "上漲空間=+6.0%"
           },
           "signal": "neutral",
           "signal_text": "尚未達標（14分 < 70分）",
@@ -239508,7 +239508,7 @@
             "ma200": 12,
             "ma200_detail": "200MA偏離=-14.2%",
             "analyst": 15,
-            "analyst_detail": "上漲空間=+51.3%"
+            "analyst_detail": "上漲空間=+51.0%"
           },
           "signal": "neutral",
           "signal_text": "尚未達標（52分 < 70分）",
@@ -239538,29 +239538,29 @@
         "TSM": {
           "ticker": "TSM",
           "rsi": 48.73,
-          "vol_ratio": 0.69,
+          "vol_ratio": 0.7,
           "rsi_trigger": false,
           "vol_confirm": false,
           "signal": "neutral",
-          "signal_text": "無波段訊號（RSI=48.7, 量比=0.69）"
+          "signal_text": "無波段訊號（RSI=48.7, 量比=0.70）"
         },
         "PLTR": {
           "ticker": "PLTR",
           "rsi": 56.92,
-          "vol_ratio": 0.64,
+          "vol_ratio": 0.65,
           "rsi_trigger": false,
           "vol_confirm": false,
           "signal": "neutral",
-          "signal_text": "無波段訊號（RSI=56.9, 量比=0.64）"
+          "signal_text": "無波段訊號（RSI=56.9, 量比=0.65）"
         },
         "NVDA": {
           "ticker": "NVDA",
           "rsi": 39.31,
-          "vol_ratio": 1.34,
+          "vol_ratio": 1.36,
           "rsi_trigger": false,
           "vol_confirm": false,
           "signal": "neutral",
-          "signal_text": "無波段訊號（RSI=39.3, 量比=1.34）"
+          "signal_text": "無波段訊號（RSI=39.3, 量比=1.36）"
         }
       },
       "pyramid": {
@@ -239640,7 +239640,7 @@
           "reason": "買入訊號（90分 >= 70分）",
           "breakdown": {
             "pe": 30,
-            "pe_detail": "PE=16.2, 10Y均=28",
+            "pe_detail": "PE=16.3, 10Y均=28",
             "fcf": 10,
             "fcf_detail": "FCF Yield=2.7%",
             "w52": 20,
@@ -239670,7 +239670,7 @@
           "score": 90,
           "signal": "green",
           "detail": [
-            "PE評分：30分 (PE=16.2, 10Y均=28)",
+            "PE評分：30分 (PE=16.3, 10Y均=28)",
             "FCF評分：10分 (FCF Yield=2.7%)",
             "52W評分：20分 (距52W高=-38.1%)",
             "均線評分：15分 (200MA偏離=-25.3%)",
@@ -239679,16 +239679,16 @@
         },
         "swing": {
           "rsi": 39.31,
-          "vol_ratio": 1.34,
+          "vol_ratio": 1.36,
           "signal": "neutral",
-          "text": "無波段訊號（RSI=39.3, 量比=1.34）"
+          "text": "無波段訊號（RSI=39.3, 量比=1.36）"
         },
         "recommendation": "價值買入（波段待確認）",
         "color": "yellow-green"
       },
-      "summary": "**【美股策略摘要】**\n\n1. **市場氣氛：** 恐慌貪婪指數中性（47.2），但債券殖利率破5%、鐘擺顯示極度貪婪，建議大幅減少新倉、等待回調。\n2. **操作機會：** 軌道B評分首選 **NVDA**（90分）達買入標準，現價$150.57（分割後成本$85.0），RSI跌至39.3具反彈潛力；次要關注 **GOOGL**（69分）接近買入。\n3. **風險提示：** 10年期美債殖利率高達5.08%壓抑估值，且多數標的量能不足，切勿盲目追高，嚴控部位。",
+      "summary": "**【美股策略摘要】**\n\n1. **市場氣氛**：恐慌貪婪指數處中性（47.1），但因長債收益率高企（5.08%），建議大幅減少新倉、等待回調。\n2. **操作機會**：軌道B僅 **NVDA**（90分）達買入標準（現價$150.57，RSI 39.3），可逢低分批佈局；GOOGL（69分）接近門檻，暫列觀察。\n3. **風險提示**：VIX處20以上波動區間，且10年美債破5%，須嚴控整體部位風險。",
       "ai_analysis": {
-        "summary": "**【美股策略摘要】**\n\n1. **市場氣氛：** 恐慌貪婪指數中性（47.2），但債券殖利率破5%、鐘擺顯示極度貪婪，建議大幅減少新倉、等待回調。\n2. **操作機會：** 軌道B評分首選 **NVDA**（90分）達買入標準，現價$150.57（分割後成本$85.0），RSI跌至39.3具反彈潛力；次要關注 **GOOGL**（69分）接近買入。\n3. **風險提示：** 10年期美債殖利率高達5.08%壓抑估值，且多數標的量能不足，切勿盲目追高，嚴控部位。",
+        "summary": "**【美股策略摘要】**\n\n1. **市場氣氛**：恐慌貪婪指數處中性（47.1），但因長債收益率高企（5.08%），建議大幅減少新倉、等待回調。\n2. **操作機會**：軌道B僅 **NVDA**（90分）達買入標準（現價$150.57，RSI 39.3），可逢低分批佈局；GOOGL（69分）接近門檻，暫列觀察。\n3. **風險提示**：VIX處20以上波動區間，且10年美債破5%，須嚴控整體部位風險。",
         "model": "gemini-2.5-flash",
         "note": "AI生成"
       }
@@ -239753,7 +239753,7 @@
               "roe": 19.76
             }
           ],
-          "ai_comment": "[✅護城河穩固] — 驚人的ROE與穩健現金流展現強大AI壟断力，10年內具備極高投資價值。"
+          "ai_comment": "✅護城河穩固 — 憑藉極高的ROE與滿分規則評分，在AI晶片領域展現出強大的定價權與長期競爭優勢。"
         },
         "GOOGL": {
           "ticker": "GOOGL",
@@ -239812,7 +239812,7 @@
               "roe": 23.41
             }
           ],
-          "ai_comment": "[✅護城河穩固] — 搜尋與廣告帝國根基深厚，配合極佳的估值與高ROE，適宜長期持有。"
+          "ai_comment": "✅護城河穩固 — 擁有穩健的財務結構與合理的本益比，搜尋與廣告霸權在未來十年依然難以撼動。"
         },
         "MSFT": {
           "ticker": "MSFT",
@@ -239871,7 +239871,7 @@
               "roe": 35.09
             }
           ],
-          "ai_comment": "[✅護城河穩固] — 雲端與軟體生態系護城河極深，雖然本益比略高但現金流與資本回報優異。"
+          "ai_comment": "✅護城河穩"
         },
         "V": {
           "ticker": "V",
@@ -239928,7 +239928,7 @@
               "roe": 44.6
             }
           ],
-          "ai_comment": "[✅護城河穩固] — 擁有無可取代的全球支付網路護城河，高ROE與強勁自由現金流完美符合長期複利標準。"
+          "ai_comment": "✅護城河穩固 — 雙頭壟斷的全球支付網路帶來極高且持久的資本回報率，雖本益比偏高但具備十年持有的強大複利特質。"
         },
         "BRK-B": {
           "ticker": "BRK-B",
@@ -239968,7 +239968,7 @@
               "roe": -4.81
             }
           ],
-          "ai_comment": "[⚠️需觀察] — 雖具備穩健的資產配置與低負債，但ROE偏低且成長動能已不如往昔。"
+          "ai_comment": "⚠️需觀察 — 雖然巴菲特自家人經營穩健且負債極低，但規則評分偏低，未來接班後的成長動能仍需時間驗證。"
         },
         "ASML": {
           "ticker": "ASML",
@@ -239984,7 +239984,7 @@
             "毛利率上升趨勢（50.5% → 52.8%）",
             "FCF Yield 尚可（2.0%）",
             "負債比率健康（D/E=8.9%）",
-            "分析師看漲（上漲空間51.3%）"
+            "分析師看漲（上漲空間51.0%）"
           ],
           "issues": [],
           "roe": 65.64,
@@ -240026,7 +240026,7 @@
               "roe": 63.83
             }
           ],
-          "ai_comment": "[✅護城河穩固] — 微影設備擁有絕對技術壟斷權，極高ROE與完美的產業地位支撐10年遠景。"
+          "ai_comment": "✅護城河穩固 — 作為全球微影曝光機的唯一霸主，其技術壁壘深不可測，是半導體產業鏈中不可替代的十年明珠。"
         },
         "AMD": {
           "ticker": "AMD",
@@ -240085,7 +240085,7 @@
               "roe": 2.41
             }
           ],
-          "ai_comment": "[⚠️需觀察] — 雖然成長潛力佳，但高達104的本益比反映了過多過熱的未來預期。"
+          "ai_comment": "⚠️需觀察 — 本益比過高且規則評分偏低，雖在急起直追，但在AI與高效能運算上仍面臨強大的競爭壓力。"
         },
         "TSM": {
           "ticker": "TSM",
@@ -240143,7 +240143,7 @@
               "roe": 34.2
             }
           ],
-          "ai_comment": "[✅護城河穩固] — 半導體代工無人能敵的絕對霸主，高達53%的自由現金流展現恐怖的賺錢能力。"
+          "ai_comment": "✅護城河穩固 — 驚人的自由現金流佔比與完美的規則評分，展現其無可匹敵的半導體晶圓代工絕對優勢。"
         },
         "PLTR": {
           "ticker": "PLTR",
@@ -240202,27 +240202,27 @@
               "roe": -14.57
             }
           ],
-          "ai_comment": "[⚠️需觀察] — 大數據軟體實力堅強，但高達121的本益比估值過貴，安全邊際不足。"
+          "ai_comment": "⚠️需觀察 — 雖然ROE與成長性表現亮眼，但極高的本益比反映了過多未來預期，長期安全邊際尚待檢視。"
         }
       },
-      "ai_summary": "**投資組合總結：** 此投資組合整體展現了極佳的企業品質與強大的科技護城河，多數公司具備高回報與優秀的現金創造能力。然而，部分AI概念股的本益比偏高，暗示市場已提前反映未來成長，選股時仍須嚴守「安全邊際」的價值投資紀律。",
+      "ai_summary": "PLTR: ⚠️需觀察 — 雖然ROE與成長性表現亮眼，但極高的本益比反映了過多未來預期，長期安全邊際尚待檢視。 總結：本投資組合整體展現了極高的資本回報率與頂尖的科技產業領導地位，多數持股具備強大護城河與長線複利潛力。唯需留意部分高本益比個股在未來十年可能面臨的估值修正與競爭風險。",
       "ai_note": "AI生成"
     },
     "howard_marks": {
       "date": "2026-12-04",
       "agent": "霍華馬克斯大腦",
       "emotion_layer": {
-        "fgi": 47.2,
+        "fgi": 47.1,
         "fgi_label": "中性",
         "fgi_state": "中性",
         "fgi_score": 0,
-        "vix": 18.39,
-        "vix_state": "正常",
-        "vix_score": 0,
+        "vix": 20.44,
+        "vix_state": "警戒",
+        "vix_score": 1,
         "treasury_10y": 5.08,
         "tnx_note": "殖利率偏高，股票估值壓力大",
-        "total_score": 0,
-        "summary": "情緒面：中性（FGI=47）+ 正常（VIX=18.4）"
+        "total_score": 1,
+        "summary": "情緒面：中性（FGI=47）+ 警戒（VIX=20.4）"
       },
       "credit_layer": {
         "value": 3.48,
@@ -240238,15 +240238,15 @@
         }
       },
       "valuation_layer": {
-        "qqq_pe": 27.686392,
+        "qqq_pe": 25.245773,
         "historical_avg": 25,
-        "premium_pct": 10.7,
+        "premium_pct": 1.0,
         "state": "合理",
         "score": 0,
         "pe_overview": {
           "NVDA": {
-            "pe": 16.172932,
-            "vs_10y_avg": "+42.2%折/溢價"
+            "pe": 16.295456,
+            "vs_10y_avg": "+41.8%折/溢價"
           },
           "GOOGL": {
             "pe": 15.232898,
@@ -240265,29 +240265,29 @@
             "vs_10y_avg": "-20.2%折/溢價"
           },
           "TSM": {
-            "pe": 24.371353,
-            "vs_10y_avg": "+13.0%折/溢價"
+            "pe": 24.013409,
+            "vs_10y_avg": "+14.2%折/溢價"
           }
         },
-        "summary": "估值層：QQQ PE=27.7（合理，vs歷史均值+10.7%）"
+        "summary": "估值層：QQQ PE=25.2（合理，vs歷史均值+1.0%）"
       },
       "pendulum": {
         "position": "極度貪婪",
         "stance": "大幅減少新倉，等待回調",
         "color": "red",
-        "total_score": -4.5,
+        "total_score": -3.5,
         "position_pct": 20,
-        "cycle_note_fallback": "市場極度貪婪（評分-4.5），霍華馬克斯警告：鐘擺終將回擺",
+        "cycle_note_fallback": "市場極度貪婪（評分-3.5），霍華馬克斯警告：鐘擺終將回擺",
         "components": {
-          "emotion": 0,
+          "emotion": 1,
           "credit": -3,
           "valuation": 0
         }
       },
-      "cycle_note": "必須密切盯緊高收益債信用利差（HY OAS）在 5.08% 高殖利率環境下的持續背離與擴大風險。",
+      "cycle_note": "必須緊盯高收益債利差（HY OAS）在5%以上無風險利率環境下的背離擴張，這往往是信用崩塌前的最後警訊。",
       "ai_insight": {
-        "cycle_note": "必須密切盯緊高收益債信用利差（HY OAS）在 5.08% 高殖利率環境下的持續背離與擴大風險。",
-        "full_text": "鐘擺: 當前市場表面情緒雖顯中性，但信用層面已悄然走向極度過熱，鐘擺正過度擺向盲目樂觀的一端。\n態度: 保持高度警惕，適度降低風險暴露，在資本價格尚未全面反映風險時，切勿隨波逐流。\n週期: 必須密切盯緊高收益債信用利差（HY OAS）在 5.08% 高殖利率環境下的持續背離與擴大風險。",
+        "cycle_note": "必須緊盯高收益債利差（HY OAS）在5%以上無風險利率環境下的背離擴張，這往往是信用崩塌前的最後警訊。",
+        "full_text": "鐘擺: 鐘擺已高懸於「極度貪婪」的極端，市場在表面理性與潛在信用風險間危險地搖擺。\n\n態度: 提高警覺、收斂防守，堅決不在信用利差極度壓縮時追逐高風險收益。\n\n週期: 必須緊盯高收益債利差（HY OAS）在5%以上無風險利率環境下的背離擴張，這往往是信用崩塌前的最後警訊。",
         "note": "AI生成"
       }
     },
@@ -240303,5 +240303,5 @@
       "2026-12-09"
     ]
   },
-  "updated_at": "2026-12-04 05:22:11 CST"
+  "updated_at": "2026-12-04 18:57:16 CST"
 }
